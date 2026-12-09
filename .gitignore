@@ -7,9 +7,10 @@ work/
 *.xapk
 *.unsigned.apk
 
-# Permitir solo el APK final parcheado en dist/
+# Permitir solo los artefactos finales parcheados en dist/
 !dist/
 !dist/*.apk
+!dist/*.xapk
 
 # SO / editores
 .DS_Store

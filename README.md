@@ -4,7 +4,8 @@ Reproductor de música (basado en Lark Player, `com.dywx.larkplayer` v2027.3.7, 
 
 ## Contenido del repo
 
-- `dist/LarkPlayer-noads-aligned-debugSigned.apk`: APK final parcheado y firmado (debug, v2/v3).
+- `dist/LarkPlayer-noads.xapk`: XAPK final (base parcheado + splits originales) firmado con la misma clave debug. **Recomendado para instalar**.
+- `dist/LarkPlayer-noads-aligned-debugSigned.apk`: solo el APK base parcheado (puede no ser compatible en algunos dispositivos).
 - `.opencode/skills/reverse-engineer-anything/`: skill de OpenCode para análisis con REA.
 - `scripts/`: utilidades REA (`rea-session.py`, `rea-view.py`, `setup-rea-tools.ps1`, `setup-rea-tools.sh`).
 - `opencode.jsonc`: configuración MCP de REA para OpenCode.
