@@ -1,0 +1,23 @@
+# Artefactos de trabajo de ingeniería inversa (pesados/regenerables)
+work/
+.tmp/
+*.log
+
+# Paquete original y APKs intermedios (no subir)
+*.xapk
+*.unsigned.apk
+
+# Permitir solo el APK final parcheado en dist/
+!dist/
+!dist/*.apk
+
+# SO / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Caches
+node_modules/
+__pycache__/
+*.pyc

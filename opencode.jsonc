@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "rea": {
+        "type": "local",
+        "command": ["D:\\npm-global\\rea.cmd", "mcp"],
+        "environment": {
+          // Opcional: ruta a Ghidra en Windows (requiere Java 21). Ejemplo:
+          // "GHIDRA_INSTALL_DIR": "C:\\tools\\ghidra_12.1.4_PUBLIC",
+
+          // Opcional: Python para motores que lo requieran (p. ej. inspect-binary-layout).
+          // "REA_PWNTOOLS_PYTHON": "python",
+
+          // Apktool (instalado en HDD para decode de recursos APK)
+          "REA_APKTOOL_COMMAND": "D:\\tools\\apktool\\apktool.bat"
+        }
+      }
+    }
+  }
+}
